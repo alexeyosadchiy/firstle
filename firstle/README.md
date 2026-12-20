@@ -45,8 +45,8 @@
 Либо клонируйте репозиторий, перейдите в папку игры и запустите HTTP-сервер:
 
 ```powershell
-git clone https://github.com/alexeyosadchiy/-EdTech.git edtech
-cd edtech/firstle
+git clone https://github.com/alexeyosadchiy/firstle.git
+cd firstle/firstle
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -148,7 +148,7 @@ node tools/serve.mjs
 
 1. Файлы игры находятся в папке `firstle/` ветки `main`. Файл `.nojekyll` хранится в корне репозитория.
 2. Откройте репозиторий → **Settings → Pages → Build and deployment**. В **Source** выберите **Deploy from a branch**, затем ветку **main**, папку **/(root)** и **Save**.
-3. После успешной публикации откройте адрес из раздела Pages. Ожидаемый адрес для этого репозитория — `https://alexeyosadchiy.github.io/-EdTech/firstle/`; он заработает после включения Pages и успешной публикации. Аккаунт GitHub для игры не нужен.
+3. После успешной публикации откройте адрес из раздела Pages. Ожидаемый адрес для этого репозитория — `https://alexeyosadchiy.github.io/firstle/firstle/`; он заработает после включения Pages и успешной публикации. Аккаунт GitHub для игры не нужен.
 4. Для обновлений заменяйте игровые файлы в той же ветке. Сборка и npm не требуются; относительные пути подходят для размещения в подпапке.
 
 Порядок настройки сверён с [официальной документацией GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
